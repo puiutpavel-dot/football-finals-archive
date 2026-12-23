@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 struct MenuView: View {
     @EnvironmentObject var game: GameState

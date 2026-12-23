@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 /// Starea aplicației — echivalentul lui `STATE` din app.js.
 /// Cariera activă și Sala Trofeelor se salvează în UserDefaults (JSON),

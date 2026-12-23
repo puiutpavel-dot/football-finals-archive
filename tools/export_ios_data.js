@@ -7,7 +7,7 @@ const fs = require("fs");
 const path = require("path");
 const P = require("./load_prototype")();
 
-const out = path.join(__dirname, "..", "ios", "WorldCupCore", "Sources", "WorldCupCore", "Resources");
+const out = path.join(__dirname, "..", "ios", "ArchiveCore", "Sources", "ArchiveCore", "Resources");
 fs.mkdirSync(out, { recursive: true });
 
 /* Data.json (română) și Data_en.json (engleză): aceeași structură și ordine —

@@ -1,6 +1,6 @@
 import SwiftUI
 import SceneKit
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - Stadionul 3D din meniu
 // Un stadion generic, noaptea: terenul din meci (cu cei 22 de jucători care joacă un meci demonstrativ în buclă),

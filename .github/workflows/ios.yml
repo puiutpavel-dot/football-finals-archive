@@ -14,7 +14,7 @@ on:
 
 jobs:
   core-tests:
-    name: Motor Swift (WorldCupCore) — teste de paritate cu JS
+    name: Motor Swift (ArchiveCore) — teste de paritate cu JS
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
         run: node tools/export_ios_data.js && node tools/make_golden.js && python3 tools/i18n/build.py
       - run: swift --version
       - run: swift test
-        working-directory: ios/WorldCupCore
+        working-directory: ios/ArchiveCore
 
   app:
     name: Aplicație iOS — build + capturi de ecran
@@ -51,13 +51,13 @@ jobs:
         run: |
           cd ios
           set -o pipefail
-          xcodebuild -project HistoryOfWorldCup.xcodeproj -scheme HistoryOfWorldCup \
+          xcodebuild -project FootballFinalsArchive.xcodeproj -scheme FootballFinalsArchive \
             -destination "id=$UDID" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 \
             || { grep -E "error:|error -|note: .*(expected|candidate)" build.log | head -60; tail -30 build.log; exit 1; }
           tail -20 build.log
       - name: Capturi de ecran
         run: |
-          APP=ios/build/Build/Products/Debug-iphonesimulator/HistoryOfWorldCup.app
+          APP=ios/build/Build/Products/Debug-iphonesimulator/FootballFinalsArchive.app
           BUNDLE=com.puiutpavel.historyofworldcup
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl status_bar "$UDID" override --time 9:41 --batteryLevel 100 --cellularBars 4 || true
@@ -113,9 +113,9 @@ jobs:
           git commit -qm "Capturi pentru ${GITHUB_SHA::7}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" screenshots
       - name: Arhivează aplicația pentru Simulator
-        run: cd ios/build/Build/Products/Debug-iphonesimulator && zip -qr "$GITHUB_WORKSPACE/HistoryOfWorldCup-simulator.zip" HistoryOfWorldCup.app
+        run: cd ios/build/Build/Products/Debug-iphonesimulator && zip -qr "$GITHUB_WORKSPACE/FootballFinalsArchive-simulator.zip" FootballFinalsArchive.app
       - uses: actions/upload-artifact@v4
         with:
-          name: HistoryOfWorldCup-simulator-app
-          path: HistoryOfWorldCup-simulator.zip
+          name: FootballFinalsArchive-simulator-app
+          path: FootballFinalsArchive-simulator.zip
           retention-days: 7

@@ -1,5 +1,5 @@
 import XCTest
-@testable import WorldCupCore
+@testable import ArchiveCore
 
 /// Vectorii de referință generați din motorul JS (`node tools/make_golden.js`).
 struct Golden: Decodable {

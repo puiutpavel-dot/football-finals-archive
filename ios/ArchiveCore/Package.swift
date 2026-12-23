@@ -2,19 +2,19 @@
 import PackageDescription
 
 let package = Package(
-    name: "WorldCupCore",
+    name: "ArchiveCore",
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [
-        .library(name: "WorldCupCore", targets: ["WorldCupCore"]),
+        .library(name: "ArchiveCore", targets: ["ArchiveCore"]),
     ],
     targets: [
         .target(
-            name: "WorldCupCore",
+            name: "ArchiveCore",
             resources: [.process("Resources")]
         ),
         .testTarget(
-            name: "WorldCupCoreTests",
-            dependencies: ["WorldCupCore"],
+            name: "ArchiveCoreTests",
+            dependencies: ["ArchiveCore"],
             resources: [.process("Resources")]
         ),
     ]

@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - „Știai că?” — o informație interesantă după fiecare meci real.
 // Prioritate: faptele scrise de mână pentru meciurile celebre, apoi cele calculate din date

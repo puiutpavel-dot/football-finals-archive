@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 struct MuseumView: View {
     @EnvironmentObject var game: GameState
@@ -57,7 +57,7 @@ struct MuseumView: View {
                     .background(Color.hwcPanel, in: RoundedRectangle(cornerRadius: 12))
                     .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.hwcBorder))
                 }
-                Text(LocalizedStringKey(tr("Rezultatele meciurilor reale: [baza de date Fjelstul](https://www.github.com/jfjelstul/worldcup) © 2023 Joshua C. Fjelstul, Ph.D., licență [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (date adaptate). Loturi: listele de loturi de pe Wikipedia.", "Real match results: [Fjelstul football database](https://www.github.com/jfjelstul/worldcup) © 2023 Joshua C. Fjelstul, Ph.D., licensed [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (adapted data). Squads: Wikipedia squad lists.")))
+                Text(LocalizedStringKey(tr("Rezultatele meciurilor reale: [baza de date Fjelstul](https://github.com/jfjelstul) © 2023 Joshua C. Fjelstul, Ph.D., licență [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (date adaptate). Loturi: listele de loturi de pe Wikipedia.", "Real match results: [Fjelstul football database](https://github.com/jfjelstul) © 2023 Joshua C. Fjelstul, Ph.D., licensed [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (adapted data). Squads: Wikipedia squad lists.")))
                     .font(.system(size: 11))
                     .foregroundStyle(Color.hwcTextDim)
                     .tint(.hwcGold)

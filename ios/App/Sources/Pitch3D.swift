@@ -1,6 +1,6 @@
 import SwiftUI
 import SceneKit
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - Terenul 3D al meciului
 // Un teren văzut din tribună, cu 22 de jucători generici (fără fețe sau nume reale) în culorile echipelor.

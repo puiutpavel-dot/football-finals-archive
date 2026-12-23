@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 /// Fundal + bară de sus comună tuturor ecranelor.
 struct ScreenContainer<Content: View>: View {

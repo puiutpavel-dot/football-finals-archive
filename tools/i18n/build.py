@@ -12,7 +12,7 @@ HERE = os.path.dirname(__file__)
 sys.path.insert(0, HERE)
 from extract_data import PATHS, walk  # noqa: E402
 
-RES = os.path.join(HERE, "..", "..", "ios", "WorldCupCore", "Sources", "WorldCupCore", "Resources")
+RES = os.path.join(HERE, "..", "..", "ios", "ArchiveCore", "Sources", "ArchiveCore", "Resources")
 LANGS = ["es", "pt", "de", "fr", "it"]
 PEN = re.compile(r"^penalties (\d+)-(\d+)$")
 
