@@ -3,8 +3,8 @@ import ArchiveCore
 
 /// Linkurile publice ale aplicației (GitHub Pages) — aceleași ca în App Store Connect.
 enum AppLinks {
-    static var privacy: URL { URL(string: "https://puiutpavel-dot.github.io/history-of-world-cup/" + tr("privacy.html", "privacy-en.html"))! }
-    static var support: URL { URL(string: "https://puiutpavel-dot.github.io/history-of-world-cup/" + tr("support.html", "support-en.html"))! }
+    static var privacy: URL { URL(string: "https://puiutpavel-dot.github.io/football-finals-archive/" + tr("privacy.html", "privacy-en.html"))! }
+    static var support: URL { URL(string: "https://puiutpavel-dot.github.io/football-finals-archive/" + tr("support.html", "support-en.html"))! }
 }
 
 /// Textul de neafiliere — același pe web, în aplicație și în descrierea din App Store.

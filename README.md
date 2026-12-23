@@ -1,10 +1,10 @@
 # Arhiva Mondialelor · Football Finals Archive 🏆
 
-*(repo: history-of-world-cup)*
+*(repo: football-finals-archive)*
 
 Prototip web jucabil pentru o aplicație iOS nativă despre istoria Campionatului Mondial de Fotbal (1930-2026) — trivia, management de echipă și simulare de meciuri, cu mecanica "confirmă sau rescrie istoria".
 
-**[▶️ Joacă prototipul](https://puiutpavel-dot.github.io/history-of-world-cup/)** (GitHub Pages)
+**[▶️ Joacă prototipul](https://puiutpavel-dot.github.io/football-finals-archive/)** (GitHub Pages)
 
 ## Conceptul jocului
 
@@ -114,7 +114,7 @@ python3 -m http.server 8080
 
 ---
 
-Parte din proiectul **HISTORY OF WORLD CUP** (aplicație iOS nativă).
+Parte din proiectul **Football Finals Archive** (aplicație iOS nativă).
 
 ## Limbi (iOS)
 Aplicația iOS e în **engleză** (implicit) și **română** (pe telefoanele setate în română; se poate schimba și din Setări → aplicația → Limbă). Textele de interfață sunt în cod, prin `tr("ro", "en")` (`ArchiveCore/Localization.swift`); conținutul (ediții, echipe, povești, reguli, legende, quiz, traseul țării) vine din `Data.json` (ro) sau `Data_en.json` (en), generate de `tools/export_ios_data.js` din prototip + `i18n_en.js`. Motorul nu citește textele, deci simularea e identică în ambele limbi. Prototipul web rămâne în română.
