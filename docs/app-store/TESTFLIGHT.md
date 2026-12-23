@@ -30,7 +30,7 @@ App Store Connect → **Users and Access → Integrations → App Store Connect 
 - Notează **Key ID** (10 caractere) și **Issuer ID** (UUID, sus pe pagină).
 
 ## 7. Secretele în GitHub
-github.com/puiutpavel-dot/history-of-world-cup → **Settings → Secrets and variables → Actions → New repository secret**, de 4 ori:
+github.com/puiutpavel-dot/football-finals-archive → **Settings → Secrets and variables → Actions → New repository secret**, de 4 ori:
 
 | Nume | Valoare |
 |---|---|

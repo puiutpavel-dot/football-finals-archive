@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - Modul principal: retrăiești un Mondial întreg.
 // Se joacă fiecare meci al ediției, în ordine cronologică, cu rezultatele reale și marcatorii.

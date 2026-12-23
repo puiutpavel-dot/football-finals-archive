@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - Hub (drum, tactici, lot)
 

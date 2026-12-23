@@ -79,7 +79,7 @@ for (const e of P.EDITIONS) {
 const pools = P.EDITIONS.map((e) => ({ year: e.year, pool: P.editionPool(e.year) }));
 
 const out = { rng, seeds, years, ratings, eligible, squadCases, matches, tacticSets, extras, pools, careers };
-const file = path.join(__dirname, "..", "ios", "WorldCupCore", "Tests", "WorldCupCoreTests", "Resources", "Golden.json");
+const file = path.join(__dirname, "..", "ios", "ArchiveCore", "Tests", "ArchiveCoreTests", "Resources", "Golden.json");
 fs.mkdirSync(path.dirname(file), { recursive: true });
 fs.writeFileSync(file, JSON.stringify(out) + "\n");
 const outcomes = careers.reduce((m, c) => (m[c.outcome] = (m[c.outcome] || 0) + 1, m), {});

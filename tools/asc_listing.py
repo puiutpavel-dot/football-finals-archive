@@ -27,7 +27,7 @@ SHOTS_DIR = sys.argv[1] if len(sys.argv) > 1 else "/tmp/shots"
 BUILD_NUMBER = os.environ.get("BUILD_NUMBER", "").strip()
 VERSION = os.environ.get("VERSION", "").strip() or "1.0"
 COPYRIGHT = os.environ.get("COPYRIGHT", "").strip()
-PAGES = "https://puiutpavel-dot.github.io/history-of-world-cup"
+PAGES = "https://puiutpavel-dot.github.io/football-finals-archive"
 SCREENS = ["menu", "runLive", "runQuiz", "runBracket", "runShootout", "runFinal", "museum", "quiz", "country"]
 
 API = "https://api.appstoreconnect.apple.com"

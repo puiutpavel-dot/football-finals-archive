@@ -67,7 +67,7 @@ Historical data: Fjelstul football database (CC-BY-SA 4.0); 2026 matches: openfo
 ## Categorie, vârstă, confidențialitate
 - Categorie principală: **Games → Trivia**; secundară: **Games → Sports**.
 - Chestionarul de vârstă: „None” la toate (fără violență reprezentată, fără jocuri de noroc, fără conținut generat de utilizatori, fără browser web) → **4+**. Textele istorice menționează scurt evenimente grave (ex. uciderea lui Escobar în 1994); dacă vrei marjă, bifează „Infrequent/Mild Mature/Suggestive Themes” → 9+.
-- App Privacy: **Data Not Collected**. Privacy Policy URL (en): `https://puiutpavel-dot.github.io/history-of-world-cup/privacy-en.html`, (ro): `…/privacy.html`. Support URL (en): `https://puiutpavel-dot.github.io/history-of-world-cup/support-en.html`, (ro): `…/support.html`.
+- App Privacy: **Data Not Collected**. Privacy Policy URL (en): `https://puiutpavel-dot.github.io/football-finals-archive/privacy-en.html`, (ro): `…/privacy.html`. Support URL (en): `https://puiutpavel-dot.github.io/football-finals-archive/support-en.html`, (ro): `…/support.html`.
 - Export compliance: fără criptare non-exceptată (`ITSAppUsesNonExemptEncryption = NO` deja în Info.plist).
 - Doar iPhone (pe iPad rulează în modul de compatibilitate).
 

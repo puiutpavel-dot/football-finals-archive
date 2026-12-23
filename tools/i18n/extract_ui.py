@@ -10,7 +10,7 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
 FILES = sorted(glob.glob(os.path.join(ROOT, "ios/App/Sources/*.swift")) +
-               glob.glob(os.path.join(ROOT, "ios/WorldCupCore/Sources/WorldCupCore/*.swift")))
+               glob.glob(os.path.join(ROOT, "ios/ArchiveCore/Sources/ArchiveCore/*.swift")))
 
 
 def read_literal(s, i):

@@ -1,6 +1,6 @@
 import StoreKit
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 /// Magazinul: un singur produs, „Full History” (non-consumable, 4,99 $),
 /// care deblochează toate edițiile (în afară de cele gratuite: 1930–1938, 1994) și toate modurile de quiz.

@@ -1,8 +1,8 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 @main
-struct HistoryOfWorldCupApp: App {
+struct FootballFinalsArchiveApp: App {
     @StateObject private var game: GameState
     @StateObject private var store: Store
 

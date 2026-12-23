@@ -5,7 +5,7 @@ import os
 import re
 
 HERE = os.path.dirname(__file__)
-SRC = os.path.join(HERE, "..", "..", "ios", "WorldCupCore", "Sources", "WorldCupCore", "Resources", "Data_en.json")
+SRC = os.path.join(HERE, "..", "..", "ios", "ArchiveCore", "Sources", "ArchiveCore", "Resources", "Data_en.json")
 # câmpurile cu text (restul: coduri, steaguri, ani, nume de jucători, minute)
 PATHS = {
     ".countries.best.label", ".countries.entries.finishLabel", ".countries.entries.matches.note",

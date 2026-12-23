@@ -9,6 +9,16 @@ international football championships, 1930–2026. It uses only historical facts
 scores). It contains no third-party trademarks, logos, emblems, trophy designs, mascots, ball designs, photos, anthems or TV footage,
 and no reference to any football governing body or its competition brands.
 
+GUIDELINE 5.2.1 (App Review Board, appeal APL606484)
+The term the Board asked us to remove no longer appears anywhere in the app or its metadata:
+- Binary: the executable, bundle name and internal module were renamed (FootballFinalsArchive / ArchiveCore); all
+  in-app text and the credit links were already reworded.
+- Metadata: name, subtitle, description, keywords, screenshots, in-app purchase texts, and the Support and Privacy Policy
+  URLs (now under /football-finals-archive/).
+The only remaining occurrence is inside the bundle identifier and the in-app purchase product ID, which were assigned when
+the app record was created and cannot be edited in App Store Connect. They are never displayed to users. If this is still
+a concern, please tell us and we will follow your guidance.
+
 No account, no login, no ads, no analytics, no tracking. All progress is stored locally.
 
 FREE CONTENT

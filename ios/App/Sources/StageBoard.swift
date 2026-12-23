@@ -1,5 +1,5 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 // MARK: - După fiecare meci: clasamentul la zi al grupei sau tabloul eliminatoriilor.
 // Se folosesc meciurile jucate până acum în calendarul cronologic al ediției (`MatchOrder`).

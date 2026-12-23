@@ -1,10 +1,10 @@
 import SwiftUI
-import WorldCupCore
+import ArchiveCore
 
 /// Linkurile publice ale aplicației (GitHub Pages) — aceleași ca în App Store Connect.
 enum AppLinks {
-    static var privacy: URL { URL(string: "https://puiutpavel-dot.github.io/history-of-world-cup/" + tr("privacy.html", "privacy-en.html"))! }
-    static var support: URL { URL(string: "https://puiutpavel-dot.github.io/history-of-world-cup/" + tr("support.html", "support-en.html"))! }
+    static var privacy: URL { URL(string: "https://puiutpavel-dot.github.io/football-finals-archive/" + tr("privacy.html", "privacy-en.html"))! }
+    static var support: URL { URL(string: "https://puiutpavel-dot.github.io/football-finals-archive/" + tr("support.html", "support-en.html"))! }
 }
 
 /// Textul de neafiliere — același pe web, în aplicație și în descrierea din App Store.
@@ -51,7 +51,7 @@ struct AboutView: View {
                 }
 
                 Panel(title: tr("Surse", "Sources")) {
-                    Text(LocalizedStringKey(tr("Rezultatele meciurilor reale: [baza de date Fjelstul](https://www.github.com/jfjelstul/worldcup) © 2023 Joshua C. Fjelstul, Ph.D., licență [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (date adaptate). Meciurile din 2026: [openfootball](https://github.com/openfootball/worldcup.json) (domeniu public). Loturi: Wikipedia. Textele istorice sunt rezumate originale.", "Real match results: [Fjelstul football database](https://www.github.com/jfjelstul/worldcup) © 2023 Joshua C. Fjelstul, Ph.D., licensed [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (adapted data). 2026 matches: [openfootball](https://github.com/openfootball/worldcup.json) (public domain). Squads: Wikipedia. The historical texts are original summaries.")))
+                    Text(LocalizedStringKey(tr("Rezultatele meciurilor reale: [baza de date Fjelstul](https://github.com/jfjelstul) © 2023 Joshua C. Fjelstul, Ph.D., licență [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (date adaptate). Meciurile din 2026: [openfootball](https://github.com/openfootball) (domeniu public). Loturi: Wikipedia. Textele istorice sunt rezumate originale.", "Real match results: [Fjelstul football database](https://github.com/jfjelstul) © 2023 Joshua C. Fjelstul, Ph.D., licensed [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (adapted data). 2026 matches: [openfootball](https://github.com/openfootball) (public domain). Squads: Wikipedia. The historical texts are original summaries.")))
                         .font(.system(size: 13)).foregroundStyle(Color.hwcTextDim).tint(.hwcGold)
                 }
 

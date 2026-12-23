@@ -1,7 +1,7 @@
 # Proiect Xcode generat cu XcodeGen (https://github.com/yonaskolb/XcodeGen):
 #   brew install xcodegen && cd ios && xcodegen
 # Fișierul .xcodeproj nu e versionat — se regenerează din acest fișier.
-name: HistoryOfWorldCup
+name: FootballFinalsArchive
 options:
   bundleIdPrefix: com.puiutpavel
   # engleză implicit; română pe telefoanele în română (en.lproj / ro.lproj)
@@ -10,22 +10,22 @@ options:
     iOS: "17.0"
   createIntermediateGroups: true
 packages:
-  WorldCupCore:
-    path: WorldCupCore
+  ArchiveCore:
+    path: ArchiveCore
 settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "1.1"
     CURRENT_PROJECT_VERSION: "1"
 targets:
-  HistoryOfWorldCup:
+  FootballFinalsArchive:
     type: application
     platform: iOS
     sources:
       - App/Sources
       - App/Resources
     dependencies:
-      - package: WorldCupCore
+      - package: ArchiveCore
     info:
       path: App/Info.plist
       properties:
@@ -48,10 +48,10 @@ targets:
         CODE_SIGN_STYLE: Automatic
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 schemes:
-  HistoryOfWorldCup:
+  FootballFinalsArchive:
     build:
       targets:
-        HistoryOfWorldCup: all
+        FootballFinalsArchive: all
     run:
       # testare locală a achiziției „Full History” fără App Store Connect (Xcode → Run)
       storeKitConfiguration: App/StoreKit/FullHistory.storekit
